@@ -1,6 +1,6 @@
 **This file is generated from doc/cross-and-package.md by script, you can directly access the original version in source code directory**
 
-Generate time (UTC): Tue, 18 Jul 2017 10:48:49 +0000
+Generate time (UTC): Thu, 12 Oct 2017 12:23:16 +0000
 
 ## Cross compiling and building packages
 
@@ -38,6 +38,8 @@ make bin-tar
 
 And it will ask you the target machine architecture name, enter it (such as i386) and press Enter.
 
+If you have compiled the greeter, then the binary package will be with greeter
+
 ### Build Debain packages
 
 Run
@@ -48,6 +50,10 @@ make deb
 
 And it will ask you the target machine architecture name, enter it (such as i386) and press Enter.
 
+If you have compiled the greeter, then the binary package will be with greeter
+
 ** WARNING You may need change deb depends**
 
 If the version of gcc is newer, mydm may need newer glibc. So under this circumstance, you need change `pkgsrc/deb_depends` to change depends.
+
+If the version of libgtk is newer, you need change `greeter/.../pkgsrc/deb_depends` to change depends.
